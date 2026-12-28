@@ -97,7 +97,7 @@ export const conversations: Conversation[] = [
 ];
 
 export const trades = [
-  { name: "Piso", photo: "piso", alt: "Mãos marcam a lápis o corte de uma régua de piso." },
+  { name: "Piso", photo: "piso", alt: "Mãos assentam um piso de madeira escura." },
   { name: "Pintura", photo: "pintura", alt: "Pessoa cola fita azul na parede antes da pintura." },
   { name: "Armários", photo: "armarios", alt: "Armários de cozinha brancos, já instalados." },
   { name: "Revestimento", photo: "revestimento", alt: "Mão com luva ajusta niveladores entre placas de revestimento." },

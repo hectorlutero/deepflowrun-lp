@@ -1,7 +1,7 @@
 /** Fotos de banco com licença comercial, só de ambiente. Origem de cada uma: FOTOS.md, nesta pasta. */
 const files = {
-  abertura: { widths: [800, 1200, 1800], ratio: [3, 2] },
-  piso: { widths: [480, 800], ratio: [800, 579] },
+  abertura: { widths: [800, 1200, 1800], ratio: [1800, 1081] },
+  piso: { widths: [480, 800], ratio: [800, 643] },
   pintura: { widths: [480, 800], ratio: [800, 804] },
   armarios: { widths: [480, 800], ratio: [800, 521] },
   revestimento: { widths: [480, 800], ratio: [800, 549] },

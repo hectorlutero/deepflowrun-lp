@@ -6,8 +6,8 @@ Arquivos em `public/lead-engine/`. São só ambiente. Nunca apresentar como obra
 
 | Arquivo | Cena | Origem |
 | --- | --- | --- |
-| `abertura` | Mãos assentando piso, contrapiso à vista (clareada) | https://www.pexels.com/photo/crop-man-installing-laminate-flooring-4263067/ |
-| `piso` | Marcação do corte de uma régua | https://www.pexels.com/photo/person-holding-pencil-1388944/ |
+| `abertura` | Marcação do corte de uma régua, martelo em primeiro plano | https://www.pexels.com/photo/person-holding-pencil-1388944/ |
+| `piso` | Mãos assentando piso escuro (clareada) | https://www.pexels.com/photo/crop-man-installing-laminate-flooring-4263067/ |
 | `pintura` | Fita azul na parede | https://www.pexels.com/photo/man-putting-adhesive-tape-on-wall-7217987/ |
 | `armarios` | Armários de cozinha prontos | https://www.pexels.com/photo/white-kitchen-furniture-and-modern-appliances-in-apartment-7535073/ |
 | `revestimento` | Argamassa e niveladores (cortada para tirar a marca da luva) | https://www.pexels.com/photo/a-close-up-shot-of-a-person-putting-tile-levelers-11806482/ |

@@ -43,9 +43,9 @@
 .le-hero-copy { width: min(1160px, 100% - 40px); margin-inline: auto; padding-block: 28px; }
 .le-hero-copy > p { margin-top: 16px; font-size: 1.125rem; line-height: 1.5; color: var(--graphite-200); max-width: 44ch; }
 .le-hero-copy .le-actions { margin-top: 24px; }
-.le-hero-scene { position: relative; min-height: 460px; }
-.le-hero-scene > img { position: absolute; inset: 0; object-position: 58% 50%; }
-.le-phone { position: absolute; left: 20px; bottom: 20px; display: flex; flex-direction: column; gap: 8px; width: 264px; padding: 14px 12px 12px; border: 6px solid var(--navy-950); border-radius: 30px; background: var(--sand); color: var(--navy-900); font-size: 1rem; line-height: 1.35; box-shadow: 0 24px 48px -12px rgba(5, 13, 28, .7); }
+.le .le-hero-scene { position: relative; padding: 236px 20px 28px; }
+.le-hero-scene > img { position: absolute; inset: 0 0 auto; height: 300px; object-position: 62% 60%; }
+.le-phone { position: relative; margin-left: auto; display: flex; flex-direction: column; gap: 8px; width: 264px; padding: 14px 12px 12px; border: 6px solid var(--navy-950); border-radius: 30px; background: var(--sand); color: var(--navy-900); font-size: 1rem; line-height: 1.35; box-shadow: 0 24px 48px -12px rgba(5, 13, 28, .7); }
 .le-phone-head { display: flex; justify-content: space-between; padding: 0 6px 4px; }
 .le-phone-in { max-width: 90%; padding: 9px 12px; border-radius: 14px; }
 .le-phone-in { align-self: flex-start; background: var(--white); border-bottom-left-radius: 4px; }
@@ -184,8 +184,9 @@
   .le-nav { font-size: 1rem; }
   .le-hero { grid-template-columns: max(20px, (100vw - 1160px) / 2) minmax(0, 520px) minmax(0, 1fr); }
   .le-hero-copy { grid-column: 2; width: auto; margin: 0; padding: 56px 32px 56px 0; align-self: center; }
-  .le-hero-scene { grid-column: 3; min-height: min(620px, 100vh - 128px); }
-  .le-phone { left: -20px; bottom: 36px; width: 288px; }
+  .le .le-hero-scene { grid-column: 3; min-height: min(620px, 100vh - 128px); padding: 0; }
+  .le-hero-scene > img { inset: 0; height: 100%; }
+  .le-phone { position: absolute; right: 28px; bottom: 28px; width: 288px; }
   .le-demo-body { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 56px; }
   .le-msg { max-width: 76%; }
   .le-day { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }

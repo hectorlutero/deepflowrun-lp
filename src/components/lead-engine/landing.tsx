@@ -35,7 +35,7 @@ function HeroScene() {
     <figure className="le-hero-scene">
       <Photo
         name="abertura"
-        alt="Mãos assentam um piso de madeira, com parte do contrapiso ainda à vista."
+        alt="Mãos marcam o corte de uma régua de piso, com o martelo em primeiro plano e parte do chão sem piso."
         sizes="(min-width: 900px) 58vw, 100vw"
         first
       />
