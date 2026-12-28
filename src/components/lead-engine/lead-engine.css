@@ -130,6 +130,9 @@
 /* Piloto */
 .le-pilot { display: grid; gap: 44px; }
 .le-pilot h2 { max-width: 16ch; }
+.le .le-partners { display: flex; flex-wrap: wrap; gap: 24px 32px; margin-top: 28px; }
+.le-partners img { width: 128px; height: 128px; border-radius: var(--radius-md); }
+.le-partners strong { display: block; margin-top: 10px; }
 .le-big { display: block; font-size: 2.6em; line-height: .95; letter-spacing: -.045em; }
 .le .le-timeline { display: grid; gap: 26px; }
 .le-timeline li { padding-left: 24px; border-left: 4px solid var(--graphite-400); }

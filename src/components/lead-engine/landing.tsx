@@ -1,5 +1,5 @@
 import { LogoMark, Wordmark } from "@/components/lp/logo-mark";
-import { faq, gains, links, pilot, scope, steps, trades } from "./content";
+import { faq, gains, links, partners, pilot, scope, steps, trades } from "./content";
 import { ConversationDemo } from "./conversation-demo";
 import { Photo } from "./photo";
 import { StepScene } from "./step-scene";
@@ -79,10 +79,10 @@ export function LeadEngineLanding() {
       <main>
         <section className="le-hero">
           <div className="le-hero-copy">
-            <h1>Seu cliente é respondido na hora, com você na obra.</h1>
+            <h1>Enquanto você está na obra, seu cliente é atendido.</h1>
             <p>
-              Para brasileiros com empresa de Home Services em Orlando. O Lead Engine conversa em inglês, português ou
-              espanhol e marca a visita na sua agenda.
+              Para brasileiros com empresa de Home Services em Orlando. O Lead Engine responde na hora, em inglês,
+              português ou espanhol, e marca a visita.
             </p>
             <div className="le-actions">
               <ContactButton />
@@ -189,8 +189,16 @@ export function LeadEngineLanding() {
               </h2>
               <p className="le-lead">
                 Somos uma operação nova nos Estados Unidos. Por isso abrimos só 3 vagas de fundador, com a implantação
-                acompanhada de perto pelos sócios, Hector Siman e Rafael Figueiredo.
+                acompanhada de perto pelos dois sócios.
               </p>
+              <ul className="le-partners">
+                {partners.map((partner) => (
+                  <li key={partner.name}>
+                    <Photo name={partner.photo} alt={`Retrato de ${partner.name}.`} sizes="128px" />
+                    <strong>{partner.name}</strong>
+                  </li>
+                ))}
+              </ul>
               <div className="le-actions">
                 <ContactButton />
               </div>

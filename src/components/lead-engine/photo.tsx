@@ -1,4 +1,4 @@
-/** Fotos de banco com licença comercial, só de ambiente. Origem de cada uma: FOTOS.md, nesta pasta. */
+/** Origem e licença de cada foto: FOTOS.md, nesta pasta. As de banco são só ambiente. */
 const files = {
   abertura: { widths: [800, 1200, 1800], ratio: [1800, 1081] },
   piso: { widths: [480, 800], ratio: [800, 643] },
@@ -6,6 +6,8 @@ const files = {
   armarios: { widths: [480, 800], ratio: [800, 521] },
   revestimento: { widths: [480, 800], ratio: [800, 549] },
   dia: { widths: [800, 1400], ratio: [800, 889] },
+  hector: { widths: [256, 384], ratio: [1, 1] },
+  rafael: { widths: [256], ratio: [1, 1] },
   pronto: { widths: [800, 1400, 2000], ratio: [2000, 1173] },
 } as const;
 

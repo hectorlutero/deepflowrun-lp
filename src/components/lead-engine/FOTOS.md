@@ -13,3 +13,7 @@ Arquivos em `public/lead-engine/`. São só ambiente. Nunca apresentar como obra
 | `revestimento` | Argamassa e niveladores (cortada para tirar a marca da luva) | https://www.pexels.com/photo/a-close-up-shot-of-a-person-putting-tile-levelers-11806482/ |
 | `dia` | Acabamento de armário de cozinha (cortada para tirar a neve da janela) | https://www.pexels.com/photo/home-renovation-caulking-a-kitchen-cabinet-38934134/ |
 | `pronto` | Cômodo vazio com piso pronto | https://www.pexels.com/photo/photo-of-an-empty-room-7027997/ |
+
+## Retratos dos sócios
+
+`hector` e `rafael`: enviados por Hector em 28/12/2026, só recortados e reduzidos. Rafael ainda precisa confirmar que autoriza o uso do retrato na página, antes de publicar.

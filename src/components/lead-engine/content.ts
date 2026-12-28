@@ -96,6 +96,11 @@ export const conversations: Conversation[] = [
   },
 ];
 
+export const partners = [
+  { name: "Hector Siman", photo: "hector" },
+  { name: "Rafael Figueiredo", photo: "rafael" },
+] as const;
+
 export const trades = [
   { name: "Piso", photo: "piso", alt: "Mãos assentam um piso de madeira escura." },
   { name: "Pintura", photo: "pintura", alt: "Pessoa cola fita azul na parede antes da pintura." },
