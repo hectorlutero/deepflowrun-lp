@@ -239,7 +239,7 @@ export function LeadEngineLanding() {
             <div className="le-close-copy">
               <h2>Traga os seus números. Mostramos a IA funcionando.</h2>
               <p>
-                Em 25 minutos, vemos quantos pedidos ficam sem resposta hoje e se a conta fecha para a sua empresa.
+                Em uma conversa curta, vemos quantos pedidos ficam sem resposta hoje e se a conta fecha para a sua empresa.
               </p>
               <div className="le-actions">
                 <ContactButton />

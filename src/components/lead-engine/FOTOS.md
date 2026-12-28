@@ -16,4 +16,4 @@ Arquivos em `public/lead-engine/`. São só ambiente. Nunca apresentar como obra
 
 ## Retratos dos sócios
 
-`hector` e `rafael`: enviados por Hector em 28/12/2026, só recortados e reduzidos. Rafael ainda precisa confirmar que autoriza o uso do retrato na página, antes de publicar.
+`hector` e `rafael`: enviados por Hector em 28/12/2026, só recortados e reduzidos. Uso dos dois na página confirmado por Hector na mesma data.

@@ -3,7 +3,7 @@
 /** `null` esconde o botão ou o vídeo: a página nunca mostra um link que não funciona. */
 export const links = {
   /** Agenda própria do Lead Engine, com horários de Orlando. A de `contact.ts` é a da demo do BI Agent. */
-  booking: null as string | null,
+  booking: "https://calendar.app.google/7Q61dQ2i2ooe4ktH7" as string | null,
   instagram: "https://ig.me/m/deepflowrun",
   /** Só ligar com o número +1 real e a demonstração aberta ao público. */
   whatsappDemo: null as string | null,
