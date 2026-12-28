@@ -96,6 +96,18 @@ export const conversations: Conversation[] = [
   },
 ];
 
+export const gains = [
+  { title: "Você não para a obra para responder", text: "A IA cuida da primeira conversa. Você assume quando quiser." },
+  {
+    title: "O idioma não trava o pedido",
+    text: "O cliente escreve em inglês, português ou espanhol. No painel, serviço, tamanho e prazo aparecem em português.",
+  },
+  {
+    title: "A visita já começa adiantada",
+    text: "O que o cliente contou está no pedido: serviço, tamanho, prazo e endereço.",
+  },
+];
+
 export const steps = [
   { title: "Anúncio", text: "Campanha no Instagram e no Facebook, na sua região." },
   { title: "Página", text: "Suas obras e um botão para pedir orçamento." },
@@ -144,7 +156,7 @@ export const pilot = [
 export const faq = [
   {
     q: "Quanto custa?",
-    a: "São três partes: a implantação, a mensalidade e os anúncios, que você paga direto à Meta. Se usar SMS, a conta e o número ficam no nome da sua empresa, e as taxas vão direto à operadora do serviço. Passamos todos os valores na conversa, antes de qualquer contrato.",
+    a: "São três partes: implantação, mensalidade e anúncios, que você paga direto à Meta. O SMS tem taxas próprias, pagas por você direto ao serviço de envio. Você recebe todos os valores por escrito antes do contrato.",
   },
   {
     q: "Preciso trocar meu número ou meu WhatsApp?",
@@ -152,7 +164,7 @@ export const faq = [
   },
   {
     q: "E se a IA não souber responder?",
-    a: "Ela não inventa. Passa a conversa para você ou para alguém da sua equipe, com tudo o que o cliente já disse. Você também pode assumir qualquer conversa quando quiser.",
+    a: "Ela passa a conversa para você ou para alguém da sua equipe, com tudo o que o cliente já disse. Você também pode assumir qualquer conversa quando quiser.",
   },
   {
     q: "Por onde meu cliente fala?",

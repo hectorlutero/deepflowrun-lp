@@ -1,14 +1,16 @@
 import { LogoMark, Wordmark } from "@/components/lp/logo-mark";
-import { conversations, faq, links, pilot, scope, steps } from "./content";
+import { conversations, faq, gains, links, pilot, scope, steps } from "./content";
 import { ConversationDemo } from "./conversation-demo";
 import "./lead-engine.css";
 
 const contactUrl = links.booking ?? links.instagram;
+/** O mesmo texto em todos os botões de contato. */
+const contactLabel = links.booking ? "Agendar uma conversa" : "Chamar no Instagram";
 
 function ContactButton() {
   return (
     <a className="le-btn" href={contactUrl} target="_blank" rel="noopener noreferrer">
-      {links.booking ? "Agendar uma conversa" : "Chamar no Instagram"}
+      {contactLabel}
     </a>
   );
 }
@@ -90,7 +92,7 @@ export function LeadEngineLanding() {
             <a href="#perguntas">Perguntas</a>
           </nav>
           <a className="le-nav-cta" href={contactUrl} target="_blank" rel="noopener noreferrer">
-            {links.booking ? "Agendar" : "Fale com a gente"}
+            {contactLabel}
           </a>
         </div>
       </header>
@@ -99,10 +101,10 @@ export function LeadEngineLanding() {
         <section className="le-hero">
           <div className="le-wrap">
             <div className="le-hero-copy">
-              <h1>Você está na obra. O pedido de orçamento não espera.</h1>
+              <h1>Seu cliente é respondido na hora, com você na obra.</h1>
               <p>
-                O Lead Engine responde o seu cliente em segundos, em inglês, português ou espanhol, e marca a visita na
-                sua agenda.
+                O Lead Engine conversa em inglês, português ou espanhol, pergunta o que falta e marca a visita na sua
+                agenda.
               </p>
               <div className="le-actions">
                 <ContactButton />
@@ -126,6 +128,23 @@ export function LeadEngineLanding() {
               </video>
             )}
             <ConversationDemo />
+          </div>
+        </section>
+
+        <section className="le-section le-after">
+          <div className="le-wrap">
+            <h2>O que muda no seu dia</h2>
+            <ul className="le-gains">
+              {gains.map((gain) => (
+                <li key={gain.title}>
+                  <h3>{gain.title}</h3>
+                  <p>{gain.text}</p>
+                </li>
+              ))}
+            </ul>
+            <div className="le-actions">
+              <ContactButton />
+            </div>
           </div>
         </section>
 
@@ -164,7 +183,7 @@ export function LeadEngineLanding() {
         <section className="le-section le-dark">
           <div className="le-wrap le-pilot">
             <div>
-              <h2>No ar em até 14 dias. Piloto de 60, sem multa.</h2>
+              <h2>Piloto de 60 dias, sem multa</h2>
               <p className="le-lead">
                 Somos uma operação nova nos Estados Unidos. Por isso abrimos só 3 vagas de fundador, com a implantação
                 acompanhada de perto pelos sócios, Hector Siman e Rafael Figueiredo.
@@ -181,6 +200,9 @@ export function LeadEngineLanding() {
             <p className="le-fine">
               Os dias 5 e 14 contam do recebimento dos seus acessos. O SMS depende da aprovação das operadoras.
             </p>
+            <div className="le-actions">
+              <ContactButton />
+            </div>
           </div>
         </section>
 
@@ -230,9 +252,6 @@ export function LeadEngineLanding() {
               <a href="https://www.instagram.com/deepflowrun" target="_blank" rel="noopener noreferrer">
                 @deepflowrun
               </a>
-            </li>
-            <li>
-              <a href="/bi-agent">BI Agent</a>
             </li>
           </ul>
           <p>© 2026 DeepFlowRun</p>

@@ -84,7 +84,7 @@ export function ConversationDemo() {
             <strong>{conversation.name}</strong>
             <span>{conversation.channel}</span>
           </div>
-          <ol className="le-msgs">
+          <ol className="le-msgs" data-simulacao>
             {conversation.messages.slice(0, count).map((message) => (
               <Bubble key={message.text} message={message} lang={conversation.id === "pt" ? "pt-BR" : conversation.id} />
             ))}
