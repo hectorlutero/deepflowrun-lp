@@ -1,6 +1,8 @@
 import { LogoMark, Wordmark } from "@/components/lp/logo-mark";
-import { conversations, faq, gains, links, pilot, scope, steps } from "./content";
+import { faq, gains, links, pilot, scope, steps, trades } from "./content";
 import { ConversationDemo } from "./conversation-demo";
+import { Photo } from "./photo";
+import { StepScene } from "./step-scene";
 import "./lead-engine.css";
 
 const contactUrl = links.booking ?? links.instagram;
@@ -27,51 +29,28 @@ function SecondButton() {
   );
 }
 
-/** O motivo da marca, na vertical: pedidos soltos passam pelos dois traços e viram uma visita na agenda. */
-function Flow() {
-  const greetings = {
-    en: "I need new flooring",
-    pt: "Queria pintar a casa",
-    es: "Quiero cambiar los gabinetes",
-  };
+/** A cena da página: as mãos na obra e, em primeiro plano, o pedido andando sozinho. */
+function HeroScene() {
   return (
-    <figure className="le-flow">
-      <div className="le-flow-in">
-        {conversations.map((item) => (
-          <div key={item.id} className="le-flow-msg">
-            <span>{item.channel}</span>
-            <p lang={item.id === "pt" ? "pt-BR" : item.id}>{greetings[item.id]}</p>
-          </div>
-        ))}
-      </div>
-      <svg className="le-flow-lines" viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M50 0C50 62 150 40 150 100" />
-        <path d="M150 0V100" />
-        <path d="M250 0C250 62 150 40 150 100" />
-      </svg>
-      <div className="le-flow-gate">Responde, entende e marca</div>
-      <div className="le-flow-out" aria-hidden="true" />
-      <div className="le-agenda">
-        <div className="le-agenda-day">Sua terça-feira</div>
-        <div className="le-slot">
-          <time>7h</time>
-          <span>Obra em Winter Park</span>
-        </div>
-        <div className="le-slot le-slot-new">
-          <time>10h</time>
-          <span>
-            <strong>Visita: Emma R.</strong>
-            Piso, 600 sq ft, Kissimmee
-          </span>
-        </div>
-        <div className="le-slot">
-          <time>13h</time>
-          <span>Obra em Winter Park</span>
-        </div>
-      </div>
-      <figcaption className="le-sr">
-        Exemplo fictício: pedidos em inglês, português e espanhol chegam por canais diferentes, e um deles vira uma
-        visita na agenda.
+    <figure className="le-hero-scene">
+      <Photo
+        name="abertura"
+        alt="Mãos assentam um piso de madeira, com parte do contrapiso ainda à vista."
+        sizes="(min-width: 900px) 58vw, 100vw"
+        first
+      />
+      <figcaption className="le-phone" data-simulacao>
+        <span className="le-phone-head">
+          <strong>Emma R.</strong>
+          <span>Exemplo</span>
+        </span>
+        <span className="le-phone-in" lang="en">
+          I need new flooring. About 600 sq ft.
+        </span>
+        <span className="le-phone-done">
+          <strong>Visita marcada</strong>
+          Terça, 10h, Kissimmee
+        </span>
       </figcaption>
     </figure>
   );
@@ -99,22 +78,32 @@ export function LeadEngineLanding() {
 
       <main>
         <section className="le-hero">
-          <div className="le-wrap">
-            <div className="le-hero-copy">
-              <h1>Seu cliente é respondido na hora, com você na obra.</h1>
-              <p>
-                O Lead Engine conversa em inglês, português ou espanhol, pergunta o que falta e marca a visita na sua
-                agenda.
-              </p>
-              <div className="le-actions">
-                <ContactButton />
-                <SecondButton />
-              </div>
-              <p className="le-hero-for">
-                Para brasileiros com empresa de piso, pintura, armários ou revestimento em Orlando e região.
-              </p>
+          <div className="le-hero-copy">
+            <h1>Seu cliente é respondido na hora, com você na obra.</h1>
+            <p>
+              Para brasileiros com empresa de Home Services em Orlando. O Lead Engine conversa em inglês, português ou
+              espanhol e marca a visita na sua agenda.
+            </p>
+            <div className="le-actions">
+              <ContactButton />
+              <SecondButton />
             </div>
-            <Flow />
+          </div>
+          <HeroScene />
+        </section>
+
+        <section className="le-trades" aria-labelledby="ramos">
+          <div className="le-wrap">
+            <h2 id="ramos">Para quem trabalha com</h2>
+            <ul>
+              {trades.map((trade) => (
+                <li key={trade.name}>
+                  <Photo name={trade.photo} alt={trade.alt} sizes="(min-width: 720px) 280px, 46vw" />
+                  <span>{trade.name}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="le-fine">Fotos ilustrativas desta página, de banco de imagens. Não são obras de clientes.</p>
           </div>
         </section>
 
@@ -128,11 +117,19 @@ export function LeadEngineLanding() {
               </video>
             )}
             <ConversationDemo />
+            <div className="le-actions">
+              <ContactButton />
+            </div>
           </div>
         </section>
 
-        <section className="le-section le-after">
-          <div className="le-wrap">
+        <section className="le-day">
+          <Photo
+            name="dia"
+            alt="Pessoa com as duas mãos no acabamento de um armário de cozinha."
+            sizes="(min-width: 900px) 55vw, 100vw"
+          />
+          <div className="le-day-copy">
             <h2>O que muda no seu dia</h2>
             <ul className="le-gains">
               {gains.map((gain) => (
@@ -148,21 +145,25 @@ export function LeadEngineLanding() {
           </div>
         </section>
 
-        <section className="le-section le-muted" id="como-funciona">
+        <section className="le-section" id="como-funciona">
           <div className="le-wrap">
             <h2>Um caminho só, do anúncio à visita</h2>
             <ol className="le-steps">
-              {steps.map((step) => (
+              {steps.map((step, index) => (
                 <li key={step.title}>
-                  <h3>{step.title}</h3>
-                  <p>{step.text}</p>
+                  <StepScene step={index} />
+                  <div>
+                    <h3>{step.title}</h3>
+                    <p>{step.text}</p>
+                  </div>
                 </li>
               ))}
             </ol>
+            <p className="le-fine">Telas desenhadas como exemplo.</p>
           </div>
         </section>
 
-        <section className="le-section">
+        <section className="le-section le-white">
           <div className="le-wrap">
             <h2>O que entra e o que não entra</h2>
             <div className="le-scope">
@@ -183,25 +184,29 @@ export function LeadEngineLanding() {
         <section className="le-section le-dark">
           <div className="le-wrap le-pilot">
             <div>
-              <h2>Piloto de 60 dias, sem multa</h2>
+              <h2>
+                <span className="le-big">60 dias</span> de piloto, sem multa
+              </h2>
               <p className="le-lead">
                 Somos uma operação nova nos Estados Unidos. Por isso abrimos só 3 vagas de fundador, com a implantação
                 acompanhada de perto pelos sócios, Hector Siman e Rafael Figueiredo.
               </p>
+              <div className="le-actions">
+                <ContactButton />
+              </div>
             </div>
-            <ol className="le-timeline">
-              {pilot.map((mark) => (
-                <li key={mark.when}>
-                  <strong>{mark.when}</strong>
-                  <span>{mark.text}</span>
-                </li>
-              ))}
-            </ol>
-            <p className="le-fine">
-              Os dias 5 e 14 contam do recebimento dos seus acessos. O SMS depende da aprovação das operadoras.
-            </p>
-            <div className="le-actions">
-              <ContactButton />
+            <div>
+              <ol className="le-timeline">
+                {pilot.map((mark) => (
+                  <li key={mark.when}>
+                    <strong>{mark.when}</strong>
+                    <span>{mark.text}</span>
+                  </li>
+                ))}
+              </ol>
+              <p className="le-fine">
+                Os dias 5 e 14 contam do recebimento dos seus acessos. O SMS depende da aprovação das operadoras.
+              </p>
             </div>
           </div>
         </section>
@@ -220,19 +225,22 @@ export function LeadEngineLanding() {
           </div>
         </section>
 
-        <section className="le-section le-dark le-close">
+        <section className="le-close">
+          <Photo name="pronto" alt="Cômodo vazio com o piso de madeira pronto e a luz da janela no chão." sizes="100vw" />
           <div className="le-wrap">
-            <h2>Traga os seus números. Mostramos a IA funcionando.</h2>
-            <p className="le-lead">
-              Em 25 minutos, vemos quantos pedidos ficam sem resposta hoje e se a conta fecha para a sua empresa.
-            </p>
-            <div className="le-actions">
-              <ContactButton />
-              {links.booking && (
-                <a className="le-btn le-btn-line" href={links.instagram} target="_blank" rel="noopener noreferrer">
-                  Chamar no Instagram
-                </a>
-              )}
+            <div className="le-close-copy">
+              <h2>Traga os seus números. Mostramos a IA funcionando.</h2>
+              <p>
+                Em 25 minutos, vemos quantos pedidos ficam sem resposta hoje e se a conta fecha para a sua empresa.
+              </p>
+              <div className="le-actions">
+                <ContactButton />
+                {links.booking && (
+                  <a className="le-btn le-btn-line" href={links.instagram} target="_blank" rel="noopener noreferrer">
+                    Chamar no Instagram
+                  </a>
+                )}
+              </div>
             </div>
           </div>
         </section>

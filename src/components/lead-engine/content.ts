@@ -96,6 +96,13 @@ export const conversations: Conversation[] = [
   },
 ];
 
+export const trades = [
+  { name: "Piso", photo: "piso", alt: "Mãos marcam a lápis o corte de uma régua de piso." },
+  { name: "Pintura", photo: "pintura", alt: "Pessoa cola fita azul na parede antes da pintura." },
+  { name: "Armários", photo: "armarios", alt: "Armários de cozinha brancos, já instalados." },
+  { name: "Revestimento", photo: "revestimento", alt: "Mão com luva ajusta niveladores entre placas de revestimento." },
+] as const;
+
 export const gains = [
   { title: "Você não para a obra para responder", text: "A IA cuida da primeira conversa. Você assume quando quiser." },
   {
